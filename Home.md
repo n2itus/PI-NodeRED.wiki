@@ -2,11 +2,11 @@
 
 These pages will help you to learn how to build some initial Node-RED flows using a Raspberry PI 3, a PI Sense Hat and the PI Web API to send and query data from the OSIsoft PI System.  
 
-1. node.js and Node-RED
-2. Node-RED on Raspberry PI
-3. Node-RED Installation
-4. Node-RED Setting Changes
-5. PI Web API Setup
-6. Node-RED Backup
-7. Node-RED / Raspberry PI 101
-8. Importing Node-RED flows and PI Asset Framework (AF)
+1. [node.js and Node-RED](https://github.com/langanjp/PI-NodeRed/wiki/node.js-and-Node-RED)
+2. [Node-RED on Raspberry PI](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-on-Raspberry-PI)
+3. [Node-RED Installation](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Installation)
+4. [Node-RED Settings](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Settings)
+5. [PI Web API Settings](https://github.com/langanjp/PI-NodeRed/wiki/PI-Web-API-Settings)
+6. [Node-RED Backup](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Backup)
+7. [Node-RED and Raspberry PI 101](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-and-Raspberry-PI-101)
+8. [Importing Node-RED flows and PI Asset Framework (AF)](https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF)

@@ -32,4 +32,4 @@ Refer to http://nodered.org/docs/security.html for details, including generating
 ### Additional Information
 If you want to add additional security or different authentication (e.g. https or ldap), take a look at: https://www.hardill.me.uk/wordpress/2015/05/11/securing-node-red/
 
-If you want more information on securing your PI Web API server with a trusted certificate, look at: https://pisquare.osisoft.com/message/73381-re-pi-web-api-lets-encrypt
+If you want more information on securing your PI Web API server with a no cost, trusted certificate, look at: https://pisquare.osisoft.com/message/73381-re-pi-web-api-lets-encrypt

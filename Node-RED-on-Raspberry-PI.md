@@ -16,3 +16,6 @@
 *  Cloud: IBM Bluemix (free for under 512mb), AWS, Azure
 *  MQTT, AMQP, Modbus, OPC-UA (server or client) integrations possible (MQTT out of box)
 *  Watson, Amazon Alexa and other integrations
+
+## Next Section:
+[Node-RED Installation](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Installation)

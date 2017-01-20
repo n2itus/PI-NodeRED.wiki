@@ -1,14 +1,14 @@
 ## Why Node-RED on Raspberry PI
 *  Node-RED built in
 *  Supports GPIO
-*  Support PI Sense Hat
+*  Support PI add-ons like PI Sense Hat
 *  Supports visualization (native dashboard, add-ins like Freeboard, http/WebSocket from any UI)
 
 ## Compared to Python on Raspberry PI
-*  Nothing wrong with Python - an alternative to Python - if you already know javascript
+*  There is nothing wrong with Python - depending upon your need, Node-RED may be a good alternative to Python - especially if you already know JavaScript or you don't know Python
    * Likewise you could use C, C++, JavaScript, Ruby, Scratch, PERL, Java (anything that can be compiled on ARMv7)
-*  Python libraries for pi accessories are much more prevalent.  May still need to do Python to get data with many.  Even Node-RED often bridges to Python library
-*  Makes your Raspberry PI a server (http, etc)
+*  Python libraries for Raspberry Pi accessories are much more prevalent.  May still need to do Python to get data from many devices (and then import into Node-RED).  Also, some Node-RED modules bridge to the devices native Python library
+*  Node-RED can make your device a server (http, etc)
 	
 ## Why Node-Red?
 *  Multi device / platform: Raspberry PI, BeagleBone Black, PC (Linux and Windows) Android, Docker

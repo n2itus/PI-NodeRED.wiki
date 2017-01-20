@@ -30,3 +30,6 @@ If you would like to see the console output, from a command prompt:
 If you would like Node-RED to automatically start from boot, from a command prompt:
 
     sudo systemctl enable nodered.service
+
+### Next Section:
+[Node-RED Settings](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Settings)

@@ -49,3 +49,4 @@ For web and IOT data sources and json manipulation, I find Node-RED a lot easier
 For delivery into the PI System, with many of the data sources use a REST endpoint or a similar delivery, the PI Web API seemed to be an obvious choice.  The same skills/mechanisms to gather the data are the same being used to write it to the PI System.  However, in the future, it might be worth looking at a hybrid approach.  Using Node-RED for all of the gathering and transformation of the messages from the various system, and PI UFL as the input mechanism to the PI System (either via the PI UFL Connector's REST endpoint or by using formatted text files). PI UFL has been around a long time and is very tried and true.
 
 ### Next Section 
+[Understanding the to RPI flow](https://github.com/langanjp/PI-NodeRed/wiki/Understanding-the-to-RPI-flow)

@@ -11,4 +11,7 @@ These pages will help you to learn how to build some initial Node-RED flows usin
 7. [Importing Node-RED flows and PI Asset Framework (AF)](https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF)
 8. [Understanding the to PI flow](https://github.com/langanjp/PI-NodeRed/wiki/Understanding-the-to-PI-flow)
 9. [Understanding the to RPI flow](https://github.com/langanjp/PI-NodeRed/wiki/Understanding-the-to-RPI-flow)
-10. [Node-RED Backup](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Backup)
+10. [Node-RED in the Cloud](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-in-the-Cloud)
+11. [Suggested Node-RED Exercises (on your own)](https://github.com/langanjp/PI-NodeRed/wiki/Suggested-Node-RED-Exercises)
+12. [Node-RED Backup](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Backup)
+

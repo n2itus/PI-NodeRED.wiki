@@ -7,5 +7,7 @@
 [Importing Node-RED flows and PI Asset Framework (AF)](https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF)  
 [Understanding the to PI flow](https://github.com/langanjp/PI-NodeRed/wiki/Understanding-the-to-PI-flow)
 [Understanding the to RPI flow](https://github.com/langanjp/PI-NodeRed/wiki/Understanding-the-to-RPI-flow)
+[Node-RED in the Cloud](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-in-the-Cloud)
+[Suggested Node-RED Exercises (on your own)](https://github.com/langanjp/PI-NodeRed/wiki/Suggested-Node-RED-Exercises)
 [Node-RED Backup](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Backup)
 

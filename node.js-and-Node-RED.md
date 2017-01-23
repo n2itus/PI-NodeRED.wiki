@@ -15,7 +15,7 @@
 *  Sources for information:
    * https://nodered.org/
    * Node and flow library: https://flows.nodered.org/
-   * Uses node.js npm (node package manager) for install of contributed or non-core nodes
+   * Uses node.js npm (node package manager) for installation of contributed or non-core nodes
    * http://developers.sensetecnic.com/
 
 ## Next Section:

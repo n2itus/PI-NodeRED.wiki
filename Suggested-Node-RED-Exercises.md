@@ -9,6 +9,8 @@ Now that you have an overview of working with Node-RED, these are some suggested
   * possible feeds:
     * Track Raspberry PI health by sending Free Memory and CPU temp to your PI system
     * Add the PI Sense HAT motion events to your PI System 
+* Change the websocket node to a more active data stream (e.g. some of the Raspberry PI info - to see how quickly the updates arrive back)
+* Add multiple elements to the websocket call (i.e. bring back more than one piece of data)
 * Install the Dashboard UI and display some PI System Data
 * Start a Bluemix instance and move the NWS and PI Web API nodes into Bluemix
 * Explore other nodes that you can add by looking at: https://flows.nodered.org

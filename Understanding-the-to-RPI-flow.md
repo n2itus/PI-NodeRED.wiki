@@ -12,8 +12,6 @@ The PI Web API Batch Controller allows for several PI Web API queries to be comb
 ![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/websocket.jpg)  
 This example builds on the last 2 examples.  This uses websocket technology to subscribe to a data feed.  In this case, it subscribes to get updates on the same sinusoid tag.  There is no need to re-query, the PI Web API server will send new values as they occur on the PI Server.  
 
-Warning: due to limitations in the Node-RED websocket node, this only works when connected to the PI Web API with anonymous authentication.  It is recommended to set up a separate PI Web API server with an account that has only the access to what is required.  Even if read access restrictions are not an issue, it is recommended that the PI Web API setting for DisableWrites to be set to true to not allow anonymous write access
-
 ## Displaying content on a Raspberry PI - from Node-RED
 Aside from devices like the Sense HAT that can be used to display information, Node-RED can be used as a local web server, able to pull PI data (and even subscribe with PI Web API Channel functionality) and display it via a user's web browser.  While there are not examples of these in this tutorial, there are 2 readily available packages that are worth mentioning.  
 

@@ -19,7 +19,7 @@ Now that you have an overview of working with Node-RED, these are some suggested
     * Optional: or program directly to Weather Underground API
 * Add cache into PI Web API flow (check for 200 or 202 response from PI Web API; add cache and ability to re-process cache)
 * Change to use PI UFL (e.g. add samba to Raspberry PI to allow you to copy to a windows machine, or add ftp scripting, etc.)
-* Build your own "nodes" for PI Web API calls
+* Build your own custom "nodes" for PI Web API calls (https://tzapu.com/help-developing-node-red-custom-nodes and https://nodered.org/docs/creating-nodes)
 
 ## Next Section:
 [Node-RED Backup](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-Backup)

@@ -37,8 +37,11 @@ This is a pretty simple flow that takes the json output from a PI Sense HAT, sep
 This flow goes to the National Weather Service site every 10 minutes to get weather updates by station (id).  The xml results are then converted into json, re-formatted and then sent to PI.
 
 ### Current grid conditions HTML messages from ERCOT (ercot.com), who manages the electrical power grid in Texas 
-![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/NWStopi.jpg)  
+![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/ercot-toPI.jpg)  
 This flow requests current grid information every 15 seconds from ercot.  The resulting html are converted into json, re-formatted ad then sent to PI.  HTML requires more effort than XML to convert to json (some querying and more manipulation)
+
+### As displayed in PI Coresight:
+![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/noderedinpi.jpg) 
 
 ### Global variables
 Node-RED allows for the use of global variables or functions. The globals init tab runs a function that sets a number of global variables, objects and functions on start-up.  These globals can be used in any of the flows, but do not persist once Node-RED is shut down.  For the data that is written to the PI System, there is a representation of the AF template stored in the globals.  This maps the data sources to the AF elements.  See this link for more information on globals: https://nodered.org/docs/writing-functions#storing-data

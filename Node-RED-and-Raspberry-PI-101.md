@@ -24,7 +24,7 @@ Sample objects:
         jsobj[attribute] --> "bar3" (in bracket notation, you can use either a string or a variable) 
 
 
-* JSON = JavaScript Object Notation = text representation of a JavaScript object.  JSON object is not a JavaScript object, but can easily be read into a JavaScript object
+* JSON = JavaScript Object Notation is a text representation of a JavaScript object.  JSON object is not a JavaScript object, but can easily be read into a JavaScript object
 
 ### Visual Editor
   
@@ -48,8 +48,13 @@ Info / Debug
 * Info: Can view info on a node (instructions on how to use node)
 * Debug: View information from a debug node
 
+### Node-RED url
+To access the web based editor, you will need to know the hostname or IP address of your RaspberryPI.  In my case, my hostname is raspberrypi and the IP address in 192.168.1.101 so the url is at that address on port 1880:  
+           
+    http://192.168.1.101:1880 or http://raspberrypi:1880
+
 ### Hello World
-Insert an "inject" node and a Sense HAT output node (gray box on the left), drawing a line between them  
+Insert an "inject" node (gray box on the left) and a Sense HAT output node (light blue box on right), drawing a line between them  
 ![](https://github.com/langanjp/PI-NodeRED/blob/master/images/helloworld-pre.jpg?raw=true)
 
 Double click on the inject node (it has defaulted to "timestamp"), select a string Payload, type Hello World and click done  
@@ -206,6 +211,9 @@ Insert and connect (as pictured above)
 This shows an example of 2 different ways to split the payload of a message.  In this case we want to split the input to allow for 2 different OS commands to be run, using the same flow.  Check the debug from the split to compare the 2 sets of 2 messages.  While the split node message has an additional "parts" object to allow you to easily combine later on, the main payload is still the same and will result in the same output when put through the OS commands node.  Also notice that the output of the inject node triggers 2 independent flows.  Un-click debug when you are done looking at the difference.  
 
 Next, check the msg.payload debug and click inject.  This will display the free memory (mb) and the cpu temperature (°C). Un-check debug when finished.
+
+### Problems?
+If something isn't working quite right here, see the next page for directions on how to import these and the other flows that you will need for the rest of this tutorial.  (It is the flow saved as 101.json)
 
 ### Next Section:
 [Importing Node-RED flows and PI Asset Framework (AF)](https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF)

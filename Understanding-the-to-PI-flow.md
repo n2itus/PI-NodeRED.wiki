@@ -28,6 +28,25 @@ Example OSIsoft PI Information needed (including timestamp):
      pathelement: "\\PIAFSERVER\AFDB\externalservices\ercot_com\realtime",
      timestamp: "2017-01-21T14:53:20.000Z"}
 
+Example mapping (this maps from the source message to the AF element and attribute)
+
+    ercot_com_realtime = {
+       "Current Frequency": {attribute: "frequency"},
+       "Instantaneous Time Error": {attribute: "timeerror"},
+       "Actual System Demand": {attribute: "demand"},
+       "Total System Capacity (not including Ancillary Services)": {attribute: "capacity"},
+       "Total Wind Output": {attribute: "windoutput"},
+       "DC_E (East)": {attribute: "DC_E(East)"},
+       "DC_L (Laredo VFT)": {attribute: "DC_L(LaredoVFT)"},
+       "DC_N (North)": {attribute: "DC_N(North)"},
+       "DC_R (Railroad)": {attribute: "DC_R(Railroad)"},
+       "DC_S (Eagle Pass)": {attribute: "DC_S(EaglePass)"},
+    };
+
+The corresponding AF Template:  
+![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/ercotAF.jpg)
+
+
 ### Environment readings JSON messages from the Raspberry PI - PI Sense HAT
 ![](https://raw.githubusercontent.com/langanjp/PI-NodeRED/master/images/sensehat-toPi.jpg)  
 This is a pretty simple flow that takes the json output from a PI Sense HAT, separates the "environment" readings, slows down the scan rate, associates them with the right AF / global variables template and sends them to PI

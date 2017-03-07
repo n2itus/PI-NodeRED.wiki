@@ -17,6 +17,7 @@
    * Node and flow library: https://flows.nodered.org/
    * Uses node.js npm (node package manager) for installation of contributed or non-core nodes
    * http://developers.sensetecnic.com/
+   * http://noderedguide.com/
 
 ## Next Section:
 [Node-RED on Raspberry PI](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-on-Raspberry-PI)

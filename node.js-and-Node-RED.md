@@ -6,7 +6,7 @@
 
 ## Wait, what about other JavaScript frameworks like Angular JS 2.0 or jquery or D3.js?
 *  These are UI frameworks based upon JavaScript - but they run in a browser to build front ends for user application
-*  These technologies usually connect the user/browser with the server (running web APIs, node.js, Node-RED, .net, Ruby on Rails, etc.) 
+*  These technologies usually connect the user/browser with the server (that are running web APIs, node.js, Node-RED, .net, Ruby on Rails, etc.) 
 
 ## Node-RED
 *  I/O focused server framework based upon node.js

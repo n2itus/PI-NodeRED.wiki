@@ -7,7 +7,7 @@ Note:
 *  ~ is your user home directory
 
 ### Ignore self-signed / invalid certificates
-After the copyright info, add this line only if your web api server will not have a valid certificate (note: a self-signed certificate is not valid).  This does mean that Node-RED will accept any certificate.
+After the copyright info, add this line only if your PI Web API server will not have a valid certificate (note: a self-signed certificate is not valid).  This does mean that Node-RED will accept any certificate.
 
     // add to ignore self signed certs  
     process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";

@@ -158,6 +158,7 @@ Now, click on the middle right debug node and move the joystick (msg.topic == "j
 Finally, take (drag with your mouse) the purple delay node at that bottom that is not connected and slide it slowly to the line right above, until it you see a dotted line.  Drop it and it will now be inserted into the existing line.  Feel free to check with the bottom right debug node to see the "motion" messages (and un-check when you are done). 
 
 ### Function or Split?  Either works.  Plus accessing OS commands for more data
+![](https://github.com/langanjp/PI-NodeRED/blob/master/images/functionorsplit.jpg?raw=true) 
 Insert and connect (as pictured above)
 * inject node:
   * Payload: String: (leave blank)

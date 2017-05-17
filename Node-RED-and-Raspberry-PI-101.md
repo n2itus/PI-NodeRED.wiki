@@ -14,12 +14,14 @@
 
 Sample objects:  
 
-    var jsobj = {foo: bar, foo2: bar3};  
+    var jsobj = {foo: bar, foo2: bar3};
+  
         jsobj.foo --> "bar"  (this is known as dot notation)
         jsobj["foo"] --> "bar"  (this is known as bracket notation) (note: dot and bracket can be combined)
         jsobj[0] --> "bar"
     
     var attribute = "foo2";
+
         jsobj.foo2 --> "bar3"
         jsobj[attribute] --> "bar3" (in bracket notation, you can use either a string or a variable) 
 

@@ -16,17 +16,17 @@ Sample objects:
 
     var jsobj = {foo: bar, foo2: bar3};
   
-        jsobj.foo --> "bar"  (this is known as dot notation)
-        jsobj["foo"] --> "bar"  (this is known as bracket notation) (note: dot and bracket can be combined)
-        jsobj[0] --> "bar"
+        jsobj.foo --> bar  (this is known as dot notation)
+        jsobj["foo"] --> bar  (this is known as bracket notation) (note: dot and bracket can be combined)
+        jsobj[0] --> bar
     
     var attribute = "foo2";
 
-        jsobj.foo2 --> "bar3"
-        jsobj[attribute] --> "bar3" (in bracket notation, you can use either a string or a variable) 
+        jsobj.foo2 --> bar3
+        jsobj[attribute] --> bar3 (in bracket notation, you can use either a string or a variable) 
 
 
-* JSON = JavaScript Object Notation is a text representation of a JavaScript object.  JSON object is not a JavaScript object, but can easily be read into a JavaScript object
+* JSON = JavaScript Object Notation is a text representation of data like xml or csv.  JSON object is not a JavaScript object, but can typically be easily read (de-serialized) into a JavaScript object
 
 ### Visual Editor
   

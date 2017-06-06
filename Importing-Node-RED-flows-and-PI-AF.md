@@ -28,6 +28,7 @@
     * Search for `<youremail>` and replace it with your email address (line 432)
   * Open toRPI.json and save (click raw and save-as)
   * Optionally open 101.json and save (click raw and save-as)
+  * Optionally open PISubroutines.json and save (click raw and save-as)
     * These are the completed flows from [Node-RED and Raspberry PI 101](https://github.com/langanjp/PI-NodeRed/wiki/Node-RED-and-Raspberry-PI-101) 
 
 * Import the saved json files
@@ -39,6 +40,7 @@
     * toPI.json --> to PI
     * toRPI.json --> to RPI
     * (Optionally) 101.json --> 101
+    * (Optionally) PISubroutines.json --> any tab
  
 * Clean up the imported websocket configuration on the flow: to RPI
   * Click on the msg.payload.WebId debug and click its sinusoid inject node

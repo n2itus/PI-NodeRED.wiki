@@ -4,7 +4,7 @@ You can get free runtime from IBM to run Node-RED 24x7 in the cloud.  As long as
 Author's note: I have been using Bluemix for over a year and it has been very reliable (and free!).  I use this to get information for my Wink Home Automation system and other feeds into my PI System.  
 
 ### SenseTechnic
-You can get limited run time for free from https://fred.sensetecnic.com.  They also offer 24x7 monthly plans starting at $9.99 a month with limited nodes.  (At that price, you may want to buy an extra Raspberry PI 3 and host it yourself!) 
+You can get limited run time for free from https://fred.sensetecnic.com.  They also offer 24x7 monthly plans starting at $9.99 a month with limited nodes.
 
 ### AWS
 Amazon's EC2 platform can be used for free for a year.  See https://nodered.org/docs/platforms/aws for setup info.
